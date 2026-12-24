@@ -1,0 +1,31 @@
+# Qt Creator
+.qtcreator/
+*.user
+
+# Сборка
+build/
+cmake-build-debug/
+cmake-build-release/
+CMakeCache.txt
+CMakeFiles/
+
+# Временные файлы
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
